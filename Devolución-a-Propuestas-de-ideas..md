@@ -13,3 +13,5 @@ Siempre teniendo como meta que sea innovador y diferenciador con respecto al mer
 Te solicitamos notificar a todos los integrantes del equipo y subir este documento junto con el IEEE830 en la rama main creando una carpeta “Documentación” y asi iniciar con el SPRINT 0.
 
 Saludos cordiales. 
+
+https://docs.google.com/document/d/1nK6y97NJHE21XWK1Ki7_LbKIGLt8p_DV/edit?usp=sharing&ouid=108281082736895368054&rtpof=true&sd=true
