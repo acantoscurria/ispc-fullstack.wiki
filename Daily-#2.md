@@ -1,0 +1,1 @@
+El día 15/10/2022, nos reunimos algunos integrantes del equipo por meet para coordinar como continuábamos con la elaboración del proyecto, la cual por problemas de horarios, comenzó a desarrollarse vía WhatsApp.
