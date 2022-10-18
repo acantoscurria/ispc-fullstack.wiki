@@ -1,0 +1,1 @@
+El día 17/10/2022, nos reunimos algunos integrantes para coordinar la carga de los archivos en el repositorio grupal, y realizar algunas correcciones en los diagramas, como así también dentro del código del sitio web. Se tomo la decisión que la carga de los diagramas y el código de las paginas, lo realizaran algunos compañeros, por cuestiones de organización.  
