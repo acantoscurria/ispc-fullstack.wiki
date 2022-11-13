@@ -1,4 +1,4 @@
-**Devolución de la profe:**
+**Devolución de la profe (30/10/2022):**
 - Logra conectarse al repositorio GitHub (colaboradores): LOGRADO. se evidencia que algunos accedieron (5 integrantes)
 - Logra agregar Issues como Historia de Usuarios: LOGRADO. muy bien comprendido con tareas internas dentro de la US. Lo unico tener en cuenta hay US sin asignar en Sprint y la Prioridad US02 significa que ya se tuvo que haberse hecho US #2 Hoja de ruta #3 (pero el detalle de inventario estimo sera para el sprint 2 y aun no realizado.
 - Logra agregar Milestone por Sprints: LOGRADO.  si el Sprint ya fue cerrado, luego de cerrar las US y TK involucradas, tambien se cierra el milestone.
