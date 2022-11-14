@@ -1,0 +1,1 @@
+El día 11/11/2022 nos reunimos para comentar los avances de los frontend y backend. El equipo sufrió la baja de cuatro integrantes, lo que nos obligo a redefinir varias tareas con la intención de llegar a cumplir los objetivos del Sprint 2. 
