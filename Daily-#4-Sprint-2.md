@@ -1,1 +1,1 @@
-El día 29/10/2022, nos reunimos para comentar los avances de los todos en cada área (front y back). Y se definió los criterios para continuar trabajando el sprint.
+El día 29/10/2022, nos reunimos para comentar los avances en cada área (front y back). Y se definió los criterios para continuar trabajando el sprint.
