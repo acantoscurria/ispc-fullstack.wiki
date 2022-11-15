@@ -1,0 +1,2 @@
+En el siguiente link se encuentra el video explicativo correspondiente al Proyecto integrador High System
+https://www.canva.com/design/DAFR-3y7Q1k/6yZsk9w8sjfFTJSnn-AzaQ/watch?utm_content=DAFR-3y7Q1k&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink
